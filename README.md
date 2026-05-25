@@ -8,3 +8,4 @@ Cloudflare Pages settings:
 - Root directory: leave empty
 
 Upload all files in this folder to GitHub.
+MBTI website v2
